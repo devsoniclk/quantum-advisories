@@ -1,0 +1,11 @@
+{"vulns": [
+ {"id": "TEST-0001", "summary": "fixture: code execution in loader", "aliases": ["CVE-0000-0001"],
+  "database_specific": {"severity": "CRITICAL"},
+  "affected": [{"package": {"name": "qiskit", "ecosystem": "PyPI"},
+    "ranges": [{"type": "ECOSYSTEM", "events": [{"introduced": "0.18.0"}, {"last_affected": "0.46.3"}]}]}]},
+ {"id": "TEST-0002", "summary": "fixture: parser DoS", "aliases": [],
+  "database_specific": {"severity": "HIGH"},
+  "affected": [{"package": {"name": "qiskit", "ecosystem": "PyPI"},
+    "ranges": [{"type": "ECOSYSTEM", "events": [{"introduced": "0"}, {"fixed": "1.4.6"}, {"introduced": "2.0.0"}, {"fixed": "2.4.2"}]}],
+    "versions": ["9.9.9"]}]}
+]}

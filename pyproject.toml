@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantum-advisories"
+version = "0.1.0"
+description = "Security advisories for 34 quantum SDKs from OSV, with fix versions and CI gating."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+quantum-advisories = "quantum_advisories.cli:main"
+
+[tool.setuptools]
+packages = ["quantum_advisories"]
