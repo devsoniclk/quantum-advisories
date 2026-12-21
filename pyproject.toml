@@ -16,3 +16,6 @@ quantum-advisories = "quantum_advisories.cli:main"
 
 [tool.setuptools]
 packages = ["quantum_advisories"]
+
+[tool.setuptools.package-data]
+quantum_advisories = ["py.typed"]
